@@ -1,0 +1,10 @@
+dataset/
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+log.txt
+__pycache__/
+*.py[cod]
+.venv/
+.env
